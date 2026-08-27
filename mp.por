@@ -9,20 +9,22 @@ programa
 
 		se (nota >= 9.0)
 		{
-			escreva("ALUNO DESTAQUE")
+			escreva("ALUNO DESTAQUE!!!")
 		}
 		senao se (nota >= 6.0 e nota <= 9.0) 
 		{
-			escreva("APROVADO")
+			escreva("APROVADO!!!")
 		}
 		senao se (nota >= 4.0 e nota <= 6.0)
 		{
-			escreva("RECUPERAÇÃO")
+			escreva("RECUPERAÇÃO!!!")
 		}
 		senao
 		{
-			escreva("REPROVADO")
+			escreva("REPROVADO!!!")
 		}
+
+		escreva("\nADRIANA MOTTA fez este código")
 	}
 }
 /* $$$ Portugol Studio $$$ 
@@ -30,7 +32,7 @@ programa
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 291; 
+ * @POSICAO-CURSOR = 393; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
